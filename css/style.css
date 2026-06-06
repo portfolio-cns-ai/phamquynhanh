@@ -223,6 +223,15 @@ h1 {
   background: var(--color-surface);
 }
 
+.fact-table .fact-name {
+  grid-column: 1 / -1;
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  min-height: 78px;
+  text-align: center;
+}
+
 .fact-table dt {
   margin: 0 0 4px;
   color: var(--color-muted);
@@ -235,6 +244,17 @@ h1 {
   margin: 0;
   color: var(--color-primary);
   font-weight: 900;
+}
+
+.fact-table .fact-name dd span {
+  display: block;
+  max-width: 100%;
+  font-size: 1.12rem;
+  line-height: 1.32;
+}
+
+.fact-table .fact-total {
+  grid-column: 1 / -1;
 }
 
 .legal-tags,

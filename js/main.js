@@ -16,7 +16,7 @@ function renderIndex() {
     item.className = brief.emphasis ? "is-emphasis" : "";
     item.innerHTML = `
       <a href="#case-${brief.code}">
-        <span>CASE ${brief.code}</span>
+        <span>Hồ sơ ${brief.code}</span>
         <strong>${brief.shortTitle}</strong>
       </a>
     `;
@@ -33,7 +33,7 @@ function renderBriefs() {
     const tags = brief.tags.map((tag) => `<span>${tag}</span>`).join("");
     article.innerHTML = `
       <div class="case-stamp">
-        <span>CASE</span>
+        <span>Hồ sơ</span>
         <strong>${brief.code}</strong>
       </div>
       <div class="brief-copy">
@@ -68,7 +68,7 @@ function openBrief(code) {
   const brief = dossier.briefs.find((item) => item.code === code);
   if (!brief) return;
 
-  modalTitle.textContent = `CASE ${brief.code}: ${brief.title}`;
+  modalTitle.textContent = `Hồ sơ ${brief.code}: ${brief.title}`;
   modalSubtitle.textContent = `${brief.focus} / ${dossier.student.field}`;
   modalSource.textContent = brief.sourceFile;
   modalFrame.src = brief.pdf;
