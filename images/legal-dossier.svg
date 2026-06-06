@@ -1,0 +1,26 @@
+<svg width="640" height="520" viewBox="0 0 640 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Legal dossier archive</title>
+  <desc id="desc">A legal case file illustration with document panels, law scale, docket labels and archival lines.</desc>
+  <rect width="640" height="520" rx="6" fill="#F7F4EF"/>
+  <rect x="54" y="42" width="532" height="434" rx="6" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="2"/>
+  <rect x="86" y="76" width="468" height="58" fill="#FBFAF7" stroke="#D6D3D1" stroke-width="2"/>
+  <rect x="110" y="96" width="140" height="12" rx="2" fill="#1E293B"/>
+  <rect x="278" y="96" width="96" height="12" rx="2" fill="#B45309"/>
+  <rect x="402" y="96" width="94" height="12" rx="2" fill="#D6D3D1"/>
+  <rect x="86" y="164" width="226" height="244" rx="4" fill="#FBFAF7" stroke="#D6D3D1" stroke-width="2"/>
+  <rect x="112" y="194" width="142" height="14" rx="2" fill="#1E293B"/>
+  <rect x="112" y="230" width="164" height="10" rx="2" fill="#D6D3D1"/>
+  <rect x="112" y="258" width="136" height="10" rx="2" fill="#D6D3D1"/>
+  <rect x="112" y="286" width="154" height="10" rx="2" fill="#D6D3D1"/>
+  <rect x="112" y="342" width="112" height="28" rx="4" fill="#7C2D12"/>
+  <rect x="342" y="164" width="212" height="244" rx="4" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="2"/>
+  <path d="M448 204V328" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M406 236H490" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M384 242L354 306H414L384 242Z" fill="#FBFAF7" stroke="#7C2D12" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M512 242L482 306H542L512 242Z" fill="#FBFAF7" stroke="#7C2D12" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M416 350H480" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M396 376H500" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="448" cy="236" r="10" fill="#B45309"/>
+  <rect x="92" y="438" width="448" height="12" rx="2" fill="#D6D3D1"/>
+  <path d="M72 60H152M72 458H152M488 60H568M488 458H568" stroke="#7C2D12" stroke-width="4" stroke-linecap="round"/>
+</svg>
